@@ -31,7 +31,7 @@
 
 - 🏗️ **Freelance software engineer** building web and AI products from API design through release.
 - ⚡ **Frontend engineering** focused on responsive interfaces, faster dashboards and accessible workflows.
-- 🤖 **Applied AI** projects in speech synthesis, voice-assisted booking and permission checks for AI agents.
+- 🤖 **Applied AI** projects in speech synthesis, voice-assisted booking and guardrails for AI agents.
 - 🌍 **Primary maintainer of [Ontara](https://github.com/Rahul9214/ontara)**, an open-source tool for supply chain analytics.
 - 📫 **Get in touch** at [rahsonu2u@gmail.com](mailto:rahsonu2u@gmail.com) for roles and collaborations.
 
@@ -62,6 +62,8 @@ I built registration and reporting screens that cut administrative work at healt
 
 Ontara helps supply chain teams trace supplier delays to affected orders and agree on how to measure performance. For example, a shipment still in transit stays out of the on-time delivery calculation until it arrives.
 
+I built [human-in-the-loop (HITL) approval](https://github.com/Rahul9214/ontara/blob/main/docs/mcp-governance.md) into the workflow. An agent can request a supply exception through MCP. A human reviewer decides whether to approve it.
+
 An early check reported success even when **4 of 12** sample questions missed the correct metric. [The fix](https://github.com/Rahul9214/ontara/pull/10) checks each question before fetching a result. All **74 tests passed** for [v0.1.0](https://github.com/Rahul9214/ontara/releases/tag/v0.1.0).
 
 [Try all four metrics offline](https://github.com/Rahul9214/ontara#try-it-locally) with Python 3.12 and synthetic data. No Snowflake account required.
@@ -82,7 +84,7 @@ An early check reported success even when **4 of 12** sample questions missed th
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" /><br>
   <img src="https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJMMiA3bDEwIDUgMTAtNXptMCA4TDIgMTVsMTAgNSAxMC01eiIvPjwvc3ZnPg==" alt="Zustand" />
   <img src="https://img.shields.io/badge/TanStack_Query-D74044?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
@@ -95,7 +97,7 @@ An early check reported success even when **4 of 12** sample questions missed th
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /><br>
   <img src="https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white" alt="tRPC" />
   <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
@@ -109,8 +111,8 @@ An early check reported success even when **4 of 12** sample questions missed th
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02LjggMTB2LjdsLjMuNnYuNGwtLjYuNGgtLjRsLS4zLS40LS4zLS41YTMgMyAwIDAgMS0yLjMgMXEtMSAwLTEuNi0uNWEyIDIgMCAwIDEtLjYtMS41cTAtMSAuNy0xLjcuOC0uNiAyLS42bDEuNy4zdi0uNnEwLS45LS4zLTEuMy0uNC0uNC0xLjMtLjRsLS45LjEtLjkuMy0uMi4xaC0uMmwtLjEtLjJ2LS43bC4yLS4xIDEtLjRMNCA0LjhxMS40IDAgMiAuNy43LjUuNyAyem0tMy4zIDEuMmguOGwuOC0uNi4zLS41VjlsLS43LS4ySDRxLS45IDAtMS4yLjMtLjQuMy0uNCAxIDAgLjUuMy44dC44LjNtNi40IDEtLjMtLjItLjEtLjMtMi02LjF2LS40cTAtLjIuMi0uMmguOGwuMy4xLjIuMyAxLjMgNS4zIDEuMi01LjMuMi0uM0gxM2wuMS4zIDEuMyA1LjQgMS40LTUuNC4xLS4zSDE3bC4yLjF2LjRsLTIgNi4xcTAgLjMtLjIuM2wtLjMuMWgtMWwtLjEtLjQtMS4zLTUuMS0xLjIgNS4xcTAgLjMtLjIuM2wtLjMuMXptMTAuMy4xQTUgNSAwIDAgMSAxOCAxMmwtLjItLjNWMTFsLjEtLjJoLjRhNCA0IDAgMCAwIDEuOC40cS43IDAgMS4yLS4yYTEgMSAwIDAgMCAuNC0uOGwtLjItLjUtLjgtLjUtMS4yLS4zcS0uOS0uMy0xLjMtLjhhMiAyIDAgMCAxLS40LTEuMkwxOCA2bC42LS42LjgtLjQgMS42LS4xaC41bC44LjMuMi4yLjEuM1Y2cTAgLjItLjIuMmgtLjNsLTEuNS0uNC0xIC4ycS0uNC4zLS40Ljd0LjIuNnEuMi4zLjkuNGwxLjEuNHEuOS4zIDEuMi44LjQuNS40IDF0LS4yIDEtLjYuN3EtLjMuMy0uOS41em0xLjUgNEExNy42IDE3LjYgMCAwIDEgLjEgMTQuNnEtLjItLjYuMy0uNGEyNCAyNCAwIDAgMCAyMSAxLjNjLjQtLjIuNy4zLjMuNm0xLTEuM2MtLjItLjUtMi4xLS4yLTMtLjFxLS40IDAgMC0uNGMxLjUtMSA0LS44IDQuMi0uNHMwIDIuOC0xLjUgNHEtLjQuMi0uMy0uMWMuMy0uOCAxLTIuNi43LTMiLz48L3N2Zz4%3D" alt="AWS" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="assets/badges/aws.svg" alt="AWS | Amazon Web Services" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /><br>
   <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
@@ -123,7 +125,26 @@ An early check reported success even when **4 of 12** sample questions missed th
   <img src="https://img.shields.io/badge/RAG-5B46B0?style=for-the-badge&logo=langchain&logoColor=white" alt="RAG" />
   <img src="https://img.shields.io/badge/MCP-151515?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
   <img src="https://img.shields.io/badge/Vapi-047E73?style=for-the-badge" alt="Vapi" />
-  <img src="https://img.shields.io/badge/Chatterbox-3365B0?style=for-the-badge" alt="Chatterbox" />
+  <img src="assets/badges/prompt-engineering.svg" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Chatterbox-3365B0?style=for-the-badge" alt="Chatterbox" /><br>
+  <img src="assets/badges/hitl.svg" alt="Human-in-the-loop (HITL)" />
+  <img src="assets/badges/guardrails.svg" alt="AI guardrails" />
+  <img src="assets/badges/ai-evals.svg" alt="AI evaluations" />
+  <img src="assets/badges/tool-calling.svg" alt="Tool Calling" />
+  <img src="assets/badges/structured-outputs.svg" alt="Structured Outputs" />
+</p>
+
+### AI Development Tools
+<p>
+  <img src="assets/badges/claude.svg" alt="Claude" />
+  <img src="assets/badges/chatgpt.svg" alt="ChatGPT" />
+  <img src="assets/badges/codex.svg" alt="Codex" />
+  <img src="assets/badges/cursor.svg" alt="Cursor" />
+  <img src="assets/badges/antigravity.svg" alt="Google Antigravity" /><br>
+  <img src="assets/badges/github-copilot.svg" alt="GitHub Copilot" />
+  <img src="assets/badges/coderabbit.svg" alt="CodeRabbit" />
+  <img src="assets/badges/gemini.svg" alt="Gemini" />
+  <img src="assets/badges/grok.svg" alt="Grok" />
 </p>
 
 ### Testing & Tools
@@ -184,7 +205,7 @@ An early check reported success even when **4 of 12** sample questions missed th
       <p align="center">
         <a href="https://github.com/Rahul9214/vetoq"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="VETOQ source" /></a>
       </p>
-      <p>I built a Python service that verifies an agent’s permissions <b>before it creates a ticket</b>. <a href="https://github.com/Rahul9214/vetoq/blob/main/docs/modules/002-verification.md">Integration tests</a> cover duplicate requests and access across workspaces.</p>
+      <p>My Python service validates <a href="https://github.com/Rahul9214/vetoq/blob/main/apps/api/src/vetoq/providers/groq.py">structured model outputs</a> and checks <a href="https://github.com/Rahul9214/vetoq/blob/main/apps/api/tests/test_action_guard.py">agent permissions</a> <b>before creating a ticket</b>. <a href="https://github.com/Rahul9214/vetoq/blob/main/docs/modules/002-verification.md">Integration tests</a> cover duplicate requests and access across workspaces.</p>
       <p><b>Stack</b> · Python · FastAPI · SQLAlchemy · PostgreSQL · pytest</p>
     </td>
   </tr>
