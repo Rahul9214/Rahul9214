@@ -43,6 +43,9 @@ An early verifier could report success even when four of 12 sample questions fai
 
 More work includes [VoxaDent](https://github.com/Rahul9214/VoxaDent) for voice-assisted booking, [RootMesh](https://github.com/Rahul9214/rootmesh) for service dependency mapping and [ConvoSphere](https://github.com/Rahul9214/ConvoSphere) for real-time chat and video.
 
+**Live demos** · [Vendor dashboard](https://vendor-management-system-indol.vercel.app/dashboard) · [VoxaDent](https://voxa-dent.vercel.app/)<br>
+**Sign-in required** · [EchoForge](https://echoforge-production-0143.up.railway.app/) · [ConvoSphere](https://convosphere-3mhi.onrender.com/)
+
 ## Technology
 
 - **Frontend** · React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, TanStack Query
