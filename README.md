@@ -12,28 +12,18 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rahulranjan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
-  <a href="mailto:rahsonu2u@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/Rahsonu/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.crio.do/learn/portfolio/rahsonu2u/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://twitter.com/rahulsonuranjan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rahul9214&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Rahul9214?label=Followers&style=flat&color=0e75b6" alt="Followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Opportunities-brightgreen?style=flat" alt="Open to Opportunities" />
+  <a href="https://www.linkedin.com/in/rahulranjan/"><img width="97" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>&nbsp;<a href="mailto:rahsonu2u@gmail.com"><img width="75" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/Rahsonu/"><img width="97" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>&nbsp;<a href="https://twitter.com/rahulsonuranjan"><img width="46" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🏗️ **Freelance software engineer** building web and AI products from API design through release.
-- ⚡ **Frontend engineering** focused on responsive interfaces, faster dashboards and accessible workflows.
-- 🤖 **Applied AI** projects in speech synthesis, voice-assisted booking and guardrails for AI agents.
-- 🌍 **Primary maintainer of [Ontara](https://github.com/Rahul9214/ontara)**, an open-source tool for supply chain analytics.
-- 📫 **Get in touch** at [rahsonu2u@gmail.com](mailto:rahsonu2u@gmail.com) for roles and collaborations.
+- 🏗️ **Freelance software engineer** taking web and AI projects from API design through release.
+- ⚡ **Frontend performance** · I cut the initial JavaScript bundle for a [vendor dashboard](https://github.com/Rahul9214/vendor-management-system) from **53 KB to 8.9 KB** by loading charts on demand.
+- 🤖 **Applied AI** · I build voice assistants and [guardrails for AI agents](https://github.com/Rahul9214/vetoq) that check permissions before a tool runs.
+- 🌍 **Open source** · I’m the **primary maintainer of [Ontara](https://github.com/Rahul9214/ontara)**. [Try it locally](https://github.com/Rahul9214/ontara#try-it-locally) or [suggest a use case](https://github.com/Rahul9214/ontara/issues/new?template=feedback.yml).
 
 ---
 
@@ -60,11 +50,11 @@ I built registration and reporting screens that cut administrative work at healt
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
 
-Ontara helps supply chain teams trace supplier delays to affected orders and agree on how to measure performance. For example, a shipment still in transit stays out of the on-time delivery calculation until it arrives.
+Ontara helps supply chain teams trace supplier delays to affected orders. It uses consistent rules for reporting, such as counting shipments toward on-time delivery only after they arrive.
 
-I built [human-in-the-loop (HITL) approval](https://github.com/Rahul9214/ontara/blob/main/docs/mcp-governance.md) into the workflow. An agent can request a supply exception through MCP. A human reviewer decides whether to approve it.
+I built [human-in-the-loop (HITL) approval](https://github.com/Rahul9214/ontara/blob/main/docs/mcp-governance.md) so an agent can request a supply exception through MCP while a human reviewer decides whether to approve it.
 
-An early check reported success even when **4 of 12** sample questions missed the correct metric. [The fix](https://github.com/Rahul9214/ontara/pull/10) checks each question before fetching a result. All **74 tests passed** for [v0.1.0](https://github.com/Rahul9214/ontara/releases/tag/v0.1.0).
+I [fixed a verification bug](https://github.com/Rahul9214/ontara/pull/10) that let 4 of 12 sample questions pass with the wrong metric. All **74 tests passed** for [v0.1.0](https://github.com/Rahul9214/ontara/releases/tag/v0.1.0).
 
 [Try all four metrics offline](https://github.com/Rahul9214/ontara#try-it-locally) with Python 3.12 and synthetic data. No Snowflake account required.
 
@@ -72,6 +62,111 @@ An early check reported success even when **4 of 12** sample questions missed th
   <a href="https://github.com/Rahul9214/ontara#try-it-locally"><img src="https://img.shields.io/badge/Try_locally-0B4A8F?style=for-the-badge&logo=python&logoColor=white" alt="Try Ontara locally" /></a>
   <a href="https://github.com/Rahul9214/ontara"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ontara source" /></a>
   <a href="https://github.com/Rahul9214/ontara/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/v0.1.0-216E39?style=for-the-badge&logo=github&logoColor=white" alt="Ontara v0.1.0 release notes" /></a>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">📊 Vendor Manage<wbr>ment System</h3>
+      <p align="center"><em>Dashboard performance &amp; mobile approvals</em></p>
+      <p align="center">
+        <a href="https://vendor-management-system-indol.vercel.app/dashboard"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=vercel&logoColor=white" alt="Vendor Management System demo" /></a>
+        <a href="https://github.com/Rahul9214/vendor-management-system"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Vendor Management System source" /></a>
+      </p>
+      <p>I cut the initial dashboard JavaScript bundle from <b>53 KB to 8.9 KB</b> by <a href="https://github.com/Rahul9214/vendor-management-system/blob/main/src/pages/Dashboard/index.tsx">loading charts on demand</a>. I also added touch controls for approvals and automatic draft saving.</p>
+      <p><b>Stack</b> · React · TypeScript · TanStack Query · Zustand · Tailwind CSS</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🛡️ VETOQ</h3>
+      <p align="center"><em>Permission checks for AI agents</em></p>
+      <p align="center">
+        <a href="https://github.com/Rahul9214/vetoq"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="VETOQ source" /></a>
+      </p>
+      <p>My Python service validates <a href="https://github.com/Rahul9214/vetoq/blob/main/apps/api/src/vetoq/providers/groq.py">structured model outputs</a> and checks <a href="https://github.com/Rahul9214/vetoq/blob/main/apps/api/tests/test_action_guard.py">agent permissions</a> <b>before creating a ticket</b>. <a href="https://github.com/Rahul9214/vetoq/blob/main/docs/modules/002-verification.md">Integration tests</a> cover duplicate requests and access across workspaces.</p>
+      <p><b>Stack</b> · Python · FastAPI · SQLAlchemy · PostgreSQL · pytest</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎙️ EchoForge</h3>
+      <p align="center"><em>Text-to-speech &amp; voice cloning</em></p>
+      <p align="center">
+        <a href="https://echoforge-production-0143.up.railway.app/"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=railway&logoColor=white" alt="EchoForge demo (sign-in required)" /></a>
+        <a href="https://github.com/Rahul9214/EchoForge"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="EchoForge source" /></a><br>
+        <sub>Demo requires sign-in</sub>
+      </p>
+      <p>I deployed Chatterbox on an <b>NVIDIA A10G GPU</b> via Modal. The <a href="https://github.com/Rahul9214/EchoForge/blob/main/src/app/api/audio/%5BgenerationId%5D/route.ts">audio endpoint</a> checks organization access before retrieving recordings from Cloudflare R2.</p>
+      <p><b>Stack</b> · Next.js · TypeScript · tRPC · Prisma · PostgreSQL · Modal · Cloudflare R2</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🦷 VoxaDent</h3>
+      <p align="center"><em>Voice-assisted dental booking</em></p>
+      <p align="center">
+        <a href="https://voxa-dent.vercel.app/"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=vercel&logoColor=white" alt="VoxaDent demo" /></a>
+        <a href="https://github.com/Rahul9214/VoxaDent"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="VoxaDent source" /></a>
+      </p>
+      <p>Patients can use a voice assistant to book visits. I added <b>slot availability checks</b>, email confirmations and a dashboard where staff can track appointment status.</p>
+      <p><b>Stack</b> · Next.js · React · PostgreSQL · Clerk · Vapi · Resend · TanStack Query</p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b> · ConvoSphere, Supreme Group, REPATHRA and RootMesh</summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">💬 Convo<wbr>Sphere</h3>
+      <p align="center"><em>Real-time chat &amp; video calls</em></p>
+      <p align="center">
+        <a href="https://convosphere-3mhi.onrender.com/"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=render&logoColor=white" alt="ConvoSphere demo (sign-in required)" /></a>
+        <a href="https://github.com/Rahul9214/ConvoSphere"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="ConvoSphere source" /></a><br>
+        <sub>Demo requires sign-in</sub>
+      </p>
+      <p>I connected messaging and video calls through the Stream SDK, protected routes with JWT and added <b>32+ themes</b> that users can switch between.</p>
+      <p><b>Stack</b> · React · Node.js · Express · MongoDB · Stream SDK · Zustand</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🏢 Supreme Group Frontend</h3>
+      <p align="center"><em>Responsive corporate website</em></p>
+      <p align="center">
+        <a href="https://github.com/Rahul9214/Supreme-Group-Frontend"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Supreme Group Frontend source" /></a>
+      </p>
+      <p>I built responsive product and service pages with <b>keyboard navigation</b>, animated transitions between tabs and reusable components for mobile and desktop.</p>
+      <p><b>Stack</b> · Next.js · TypeScript · React · Tailwind CSS · Framer Motion</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🔄 REPATHRA</h3>
+      <p align="center"><em>Cross-device task recovery</em></p>
+      <p align="center">
+        <a href="https://github.com/Rahul9214/repathra"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="REPATHRA source" /></a>
+      </p>
+      <p>I built a way to <b>resume an interrupted task</b> on a second device, even when the workflow has changed since the user started it.</p>
+      <p><b>Stack</b> · Next.js · TypeScript · Drizzle · PostgreSQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🕸️ Root<wbr>Mesh</h3>
+      <p align="center"><em>Service dependency mapping</em></p>
+      <p align="center">
+        <a href="https://github.com/Rahul9214/rootmesh"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="RootMesh source" /></a>
+      </p>
+      <p>I mapped <b>dependencies between services</b> in FalkorDB so teams can trace which systems rely on each other. The dashboard receives updates over WebSockets.</p>
+      <p><b>Stack</b> · Next.js · Python · FastAPI · FalkorDB · WebSockets</p>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/Rahul9214?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a>
 </p>
 
 ---
@@ -162,147 +257,17 @@ An early check reported success even when **4 of 12** sample questions missed th
 
 ---
 
-## 🚀 Featured Projects
+## 🤝 Work With Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎙️ EchoForge</h3>
-      <p align="center"><em>Text-to-speech &amp; voice cloning</em></p>
-      <p align="center">
-        <a href="https://echoforge-production-0143.up.railway.app/"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=railway&logoColor=white" alt="EchoForge demo (sign-in required)" /></a>
-        <a href="https://github.com/Rahul9214/EchoForge"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="EchoForge source" /></a><br>
-        <sub>Demo requires sign-in</sub>
-      </p>
-      <p>I deployed Chatterbox on an <b>NVIDIA A10G GPU</b> via Modal. The <a href="https://github.com/Rahul9214/EchoForge/blob/main/src/app/api/audio/%5BgenerationId%5D/route.ts">audio endpoint</a> checks organization access before retrieving recordings from Cloudflare R2.</p>
-      <p><b>Stack</b> · Next.js · TypeScript · tRPC · Prisma · PostgreSQL · Modal · Cloudflare R2</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🦷 VoxaDent</h3>
-      <p align="center"><em>Voice-assisted dental booking</em></p>
-      <p align="center">
-        <a href="https://voxa-dent.vercel.app/"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=vercel&logoColor=white" alt="VoxaDent demo" /></a>
-        <a href="https://github.com/Rahul9214/VoxaDent"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="VoxaDent source" /></a>
-      </p>
-      <p>Patients can use a voice assistant to book visits. I added <b>slot availability checks</b>, email confirmations and a dashboard where staff can track appointment status.</p>
-      <p><b>Stack</b> · Next.js · React · PostgreSQL · Clerk · Vapi · Resend · TanStack Query</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📊 Vendor Manage<wbr>ment System</h3>
-      <p align="center"><em>Dashboard performance &amp; mobile approvals</em></p>
-      <p align="center">
-        <a href="https://vendor-management-system-indol.vercel.app/dashboard"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=vercel&logoColor=white" alt="Vendor Management System demo" /></a>
-        <a href="https://github.com/Rahul9214/vendor-management-system"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Vendor Management System source" /></a>
-      </p>
-      <p>I cut the initial dashboard JavaScript bundle from <b>53 KB to 8.9 KB</b> by <a href="https://github.com/Rahul9214/vendor-management-system/blob/main/src/pages/Dashboard/index.tsx">loading charts on demand</a>. I also added touch controls for approvals and automatic draft saving.</p>
-      <p><b>Stack</b> · React · TypeScript · TanStack Query · Zustand · Tailwind CSS</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ VETOQ</h3>
-      <p align="center"><em>Permission checks for AI agents</em></p>
-      <p align="center">
-        <a href="https://github.com/Rahul9214/vetoq"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="VETOQ source" /></a>
-      </p>
-      <p>My Python service validates <a href="https://github.com/Rahul9214/vetoq/blob/main/apps/api/src/vetoq/providers/groq.py">structured model outputs</a> and checks <a href="https://github.com/Rahul9214/vetoq/blob/main/apps/api/tests/test_action_guard.py">agent permissions</a> <b>before creating a ticket</b>. <a href="https://github.com/Rahul9214/vetoq/blob/main/docs/modules/002-verification.md">Integration tests</a> cover duplicate requests and access across workspaces.</p>
-      <p><b>Stack</b> · Python · FastAPI · SQLAlchemy · PostgreSQL · pytest</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">💬 Convo<wbr>Sphere</h3>
-      <p align="center"><em>Real-time chat &amp; video calls</em></p>
-      <p align="center">
-        <a href="https://convosphere-3mhi.onrender.com/"><img width="105" src="https://img.shields.io/badge/Live_Demo-0B4A8F?style=for-the-badge&logo=render&logoColor=white" alt="ConvoSphere demo (sign-in required)" /></a>
-        <a href="https://github.com/Rahul9214/ConvoSphere"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="ConvoSphere source" /></a><br>
-        <sub>Demo requires sign-in</sub>
-      </p>
-      <p>I connected messaging and video calls through the Stream SDK, protected routes with JWT and added <b>32+ themes</b> that users can switch between.</p>
-      <p><b>Stack</b> · React · Node.js · Express · MongoDB · Stream SDK · Zustand</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🏢 Supreme Group Frontend</h3>
-      <p align="center"><em>Responsive corporate website</em></p>
-      <p align="center">
-        <a href="https://github.com/Rahul9214/Supreme-Group-Frontend"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Supreme Group Frontend source" /></a>
-      </p>
-      <p>I built responsive product and service pages with <b>keyboard navigation</b>, animated transitions between tabs and reusable components for mobile and desktop.</p>
-      <p><b>Stack</b> · Next.js · TypeScript · React · Tailwind CSS · Framer Motion</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔄 REPATHRA</h3>
-      <p align="center"><em>Cross-device task recovery</em></p>
-      <p align="center">
-        <a href="https://github.com/Rahul9214/repathra"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="REPATHRA source" /></a>
-      </p>
-      <p>I built a way to <b>resume an interrupted task</b> on a second device, even when the workflow has changed since the user started it.</p>
-      <p><b>Stack</b> · Next.js · TypeScript · Drizzle · PostgreSQL</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🕸️ Root<wbr>Mesh</h3>
-      <p align="center"><em>Service dependency mapping</em></p>
-      <p align="center">
-        <a href="https://github.com/Rahul9214/rootmesh"><img width="92" src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="RootMesh source" /></a>
-      </p>
-      <p>I mapped <b>dependencies between services</b> in FalkorDB so teams can trace which systems rely on each other. The dashboard receives updates over WebSockets.</p>
-      <p><b>Stack</b> · Next.js · Python · FastAPI · FalkorDB · WebSockets</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/Rahul9214?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="352" src="https://github-readme-stats.vercel.app/api?username=Rahul9214&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide=stars,issues,contribs&hide_rank=true&custom_title=Coding%20Activity" alt="GitHub commits and pull requests" />
-  <img width="352" src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul9214&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img width="339" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul9214&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-  <img width="365" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rahul9214&theme=tokyonight&utcOffset=5.5" alt="Commits by hour in Indian Standard Time" />
-</p>
-
-<p align="center">
-  <img width="710" src="https://github-trophies.vercel.app/?username=Rahul9214&theme=tokyonight&no-frame=true&margin-w=10&row=1&column=6&title=MultiLanguage,LongTimeUser,Repositories,PullRequest,Followers,Issues" alt="GitHub profile trophies" />
-</p>
-
-<p align="center">
-  <img width="710" src="https://ghchart.rshah.org/7aa2f7/Rahul9214" alt="GitHub contributions over the last year" />
-</p>
-
----
-
-## 🎯 What I'm Exploring
-
-- 🤖 **Applied AI** · Evaluating how well agents retrieve context with RAG, call tools through MCP and recover from errors in LangGraph.
-- 🏛️ **System design** · Keeping task state consistent across devices and controlling access across workspaces.
-- ☁️ **Cloud engineering** · Deploying and monitoring services with AWS, Docker and GitHub Actions.
-- ⚡ **Frontend performance** · Measuring what users download before they can interact with a page.
-
----
-
-## 🤝 Let's Build Something Great Together
-
-- 💼 **Job opportunities** · I'm available immediately for **frontend, full-stack and applied AI roles**, including remote opportunities.
-- 🌍 **Open source** · I welcome collaborations on developer tools and accessible interfaces.
-- 💡 **Working with supply chain data?** [Suggest a use case for Ontara](https://github.com/Rahul9214/ontara/issues/new?template=feedback.yml).
+- 💼 **Job opportunities** · I’m open to **frontend, full-stack and applied AI roles**, including remote work. [Email me](mailto:rahsonu2u@gmail.com) with the role and the problem your team is solving.
+- 🌍 **Open source** · I welcome collaborations on developer tools, accessible interfaces and AI evaluation.
+- 💡 **Contribute to Ontara** · [Try a new question](https://github.com/Rahul9214/ontara/blob/main/CONTRIBUTING.md#try-the-reference-data) or [suggest a use case](https://github.com/Rahul9214/ontara/issues/new?template=feedback.yml).
 
 <p align="center">
   <a href="mailto:rahsonu2u@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-0B4A8F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rahul" /></a>
   <a href="https://www.linkedin.com/in/rahulranjan/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="Connect on LinkedIn" /></a>
 </p>
 
----
-
 <p align="center">
-  <sub>⚡ He/Him &nbsp;·&nbsp; 📍 New Delhi, India &nbsp;·&nbsp; 🌱 <em>Always learning, always shipping</em></sub>
+  <sub>⚡ He/Him &nbsp;·&nbsp; 📍 New Delhi, India</sub>
 </p>
