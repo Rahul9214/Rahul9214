@@ -8,7 +8,7 @@
 
 <p align="center">
   <em>4+ years in software engineering · Building end-to-end products, intelligent agents and secure, reliable AI systems.</em><br>
-  📍 New Delhi, India &nbsp;·&nbsp; <strong>Open to global remote roles, freelance projects &amp; collaborations</strong>
+  📍 New Delhi, India &nbsp;·&nbsp; <strong>Open to opportunities in India, remote roles worldwide, freelance projects &amp; collaborations</strong>
 </p>
 
 <p align="center">
@@ -282,7 +282,7 @@ I built registration and reporting screens that cut administrative work at healt
 
 ## 🤝 Work With Me
 
-- 💼 **Full-time & startup opportunities** · Open to senior-level full-stack, AI engineering, agentic AI and early-stage product engineering roles with remote-first teams in the US and globally. Available immediately.
+- 💼 **Full-time & startup opportunities** · Open to senior-level full-stack, AI engineering, agentic AI and early-stage product engineering roles across India and with remote teams worldwide. Available immediately.
 - 🚀 **Freelance & contract work** · End-to-end AI-native product development, agent integrations, secure API/backend development, performance and reliability improvements.
 - 🌍 **Open source & collaboration** · Interested in multi-agent systems, AI evaluations, developer tooling and AI security. [Contribute to Ontara](https://github.com/Rahul9214/ontara/blob/main/CONTRIBUTING.md) or [suggest a use case](https://github.com/Rahul9214/ontara/issues/new?template=feedback.yml).
 - ✍️ **Technical writing** · [DEV Community](https://dev.to/rahul9214/rootmesh-building-a-sub-millisecond-autonomous-threat-memory-engine-with-falkordb-5h9o) · [CoderLegion](https://coderlegion.com/user/Rahul9214). Let's connect if you're building something in these areas.
